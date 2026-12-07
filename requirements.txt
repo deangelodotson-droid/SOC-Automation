@@ -1,10 +1,5 @@
-# ==================================================
 # DotsonLab SOC Automation Framework
-# Preliminary Python Dependencies
-# ==================================================
+# Original laboratory environment: Python 3.14.4
 
-# REST API and HTTP communication
-requests>=2.32,<3
-
-# Environment variable configuration
-python-dotenv>=1.0,<2
+# External HTTP and REST API dependency
+requests==2.34.2
