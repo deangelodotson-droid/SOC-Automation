@@ -118,6 +118,18 @@ Thumbs.db
 *.swp
 *.swo
 
+# Additional DotsonLab credential protection
+*.env
+*.env.*
+!.env.example
+!*.env.example
+
+# Original laboratory credential configuration
+config/abuseipdb.env
+
+# Previous Python development versions
+*.py.pre-*
+
 # ==================================================
 # END DOTSONLAB SECURITY EXCLUSIONS
 # ==================================================
