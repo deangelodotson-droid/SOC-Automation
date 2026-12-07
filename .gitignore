@@ -1,0 +1,123 @@
+# ==================================================
+# DOTSONLAB SOC AUTOMATION FRAMEWORK
+# Python and Security Git Exclusions
+# ==================================================
+
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python distribution and packaging
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+pip-wheel-metadata/
+
+# Testing and code coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+secrets.json
+credentials.json
+api_keys.json
+api_keys.txt
+config.local.*
+config.private.*
+
+# Authentication tokens
+*.token
+*.secret
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Sensitive asset configurations
+config/assets.json
+config/asset_inventory.json
+config/settings.local.json
+config/settings.private.json
+
+# Wazuh security logs
+logs/
+*.log
+alerts.json
+alerts.jsonl
+enriched_alerts.jsonl
+
+# Security incident records
+incidents/
+INC-*.json
+incident_register.csv
+
+# Digital forensic evidence
+evidence/
+forensic-images/
+memory-dumps/
+*.pcap
+*.pcapng
+*.evtx
+*.raw
+*.dd
+*.E01
+*.mem
+*.dmp
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Sensitive exports
+exports/
+private/
+screenshots/unreviewed/
+
+# Backups
+backups/
+*.bak
+*.backup
+*.old
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# ==================================================
+# END DOTSONLAB SECURITY EXCLUSIONS
+# ==================================================
