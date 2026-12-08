@@ -1,0 +1,30 @@
+{
+    "10.10.10.10": {
+        "hostname": "LAB-DC01",
+        "role": "Domain Controller",
+        "os": "Windows Server",
+        "criticality": "HIGH",
+        "environment": "SOC-HOMELAB"
+    },
+    "10.10.10.20": {
+        "hostname": "LAB-WIN11-01",
+        "role": "Domain-Joined Workstation",
+        "os": "Windows 11",
+        "criticality": "MEDIUM",
+        "environment": "SOC-HOMELAB"
+    },
+    "10.10.10.30": {
+        "hostname": "LAB-SIEM01",
+        "role": "SIEM Server",
+        "os": "Linux",
+        "criticality": "HIGH",
+        "environment": "SOC-HOMELAB"
+    },
+    "10.10.10.40": {
+        "hostname": "LAB-KALI01",
+        "role": "Security Testing Workstation",
+        "os": "Kali Linux",
+        "criticality": "LOW",
+        "environment": "SOC-HOMELAB"
+    }
+}
