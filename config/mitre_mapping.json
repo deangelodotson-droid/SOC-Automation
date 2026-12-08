@@ -1,0 +1,30 @@
+{
+    "100100": {
+        "technique_id": "T1110",
+        "technique_name": "Brute Force",
+        "tactic": "Credential Access",
+        "description": "A Kerberos authentication failure was detected. An isolated failure may be caused by an incorrect password and does not independently establish brute-force activity.",
+        "confidence": "LOW",
+        "investigation_steps": [
+            "Identify the affected Active Directory account",
+            "Determine the source IP address",
+            "Check for additional authentication failures",
+            "Review account lockout events"
+        ]
+    },
+    "100101": {
+        "technique_id": "T1110",
+        "technique_name": "Brute Force",
+        "tactic": "Credential Access",
+        "description": "Multiple failed Kerberos authentication attempts against the same account were detected within 60 seconds. This behavior may indicate password guessing or an authentication configuration problem.",
+        "confidence": "MEDIUM",
+        "investigation_steps": [
+            "Identify the source workstation",
+            "Review authentication failures for the affected account",
+            "Check Windows Event ID 4740 for account lockouts",
+            "Investigate whether successful authentication followed the failures",
+            "Determine whether the activity was authorized testing",
+            "Escalate suspicious activity according to the incident response procedure"
+        ]
+    }
+}
